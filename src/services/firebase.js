@@ -3,13 +3,13 @@ import { getAuth, setPersistence, browserLocalPersistence } from 'firebase/auth'
 
 // please replace with own crediantials
 const firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: "",
-  measurementId: ""
+  apiKey: "AIzaSyAss_Ovy8WnyjBuNCCd_jjuCdJpYWHgKVI",
+  authDomain: "task-manager-7a470.firebaseapp.com",
+  projectId: "task-manager-7a470",
+  storageBucket: "task-manager-7a470.firebasestorage.app",
+  messagingSenderId: "196903778292",
+  appId: "1:196903778292:web:1d05d4392e4caecd146ba1",
+  measurementId: "G-JM06SCVKJN"
 };
 
 if (!firebaseConfig.apiKey || firebaseConfig.apiKey === "") {
